@@ -45,3 +45,5 @@ offsets.Head = c0.Head * CFrame.new(0,2,0) -- moves the head 2 studs up its usua
 ### Respawning
 
 You don't need to do anything to stop `_G.BFAnim` from animating when your character respawns, it does it automatically. If you don't want this, just rehook it to your character using `_G.BFAnim:Hook()` like you do normally
+
+It is good practice to break any loops you have running for animations when the player respawns as it might interfere with any animations any script after tries running
