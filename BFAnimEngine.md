@@ -16,6 +16,8 @@ _G.BFAnims:Hook()
 to hook the script onto your character. If there is no available character or the character is already hooked onto, it will throw an error.
 
 This will overwrite the data in the internal part storage and your new parts will now be animated.
+### Animating
+
 
 Before you proceed, you should know that below is the structure of `_G.BFAnim.Offsets`, a table you will use to animate your character.
 
