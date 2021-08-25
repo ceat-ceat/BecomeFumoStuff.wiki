@@ -3,7 +3,7 @@ BFAnimEngine is an animation script that lets you animate your fumo in [`Become 
 # Usage
 In order to get the script working you first have to run it in any script to add functions to `_G.BFAnims`
 ```lua
-loadstring(game:HttpGet("https://raw.githubusercontent.com/ceat-ceat/BecomeFumoStuff/main/BFAnimEngine.lua")()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ceat-ceat/BecomeFumoStuff/main/BFAnimEngine.lua"))()
 ```
 If the script is ran again, it will not overwrite the data and you will be able to use it normally
 
