@@ -47,3 +47,18 @@ offsets.Head = c0.Head * CFrame.new(0,2,0) -- moves the head 2 studs up its usua
 You don't need to do anything to stop `_G.BFAnim` from animating when your character respawns, it does it automatically. If you don't want this, just rehook it to your character using `_G.BFAnim:Hook()` like you do normally
 
 It is good practice to break any loops you have running for animations when the player respawns as it might interfere with any animations any script after tries running
+
+## Other Functions
+
+`void` **_G.BFAnim:AddPart(`string` Name, `table` Parameters)
+
+Adds a part to the parts list, making it animatable.
+
+**Config Table**
+| Index | Value | IsRequired | Description |
+| ----- | ----- | ---------- | ----------- |
+| Part0 | [`Instance`](https://developer.roblox.com/en-us/api-reference/class/Instance) | `true` | The part that Part1 should be attached to |
+| Part1 | [`Instance`](https://developer.roblox.com/en-us/api-reference/class/Instance) | `true` | The part that is anchored to Part0 |
+| C0 | [`CFrame`](https://developer.roblox.com/api-reference/datatype/CFrame) | `false` | The Offset between Part0 and Part1|
+
+Basically, the config table is like a weld instance.
