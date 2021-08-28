@@ -61,4 +61,4 @@ Adds a part to the parts list, making it animatable.
 | Part1 | [`Instance`](https://developer.roblox.com/en-us/api-reference/class/Instance) | `true` | The part that is anchored to Part0 |
 | C0 | [`CFrame`](https://developer.roblox.com/api-reference/datatype/CFrame) | `false` | The Offset between Part0 and Part1|
 
-Basically, the config table is like a weld instance.
+Basically, the config table is like a Motor6D.
