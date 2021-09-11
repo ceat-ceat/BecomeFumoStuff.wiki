@@ -50,7 +50,7 @@ It is good practice to break any loops you have running for animations when the 
 
 ## Other Functions
 
-`void` **_G.BFAnim:AddPart(`string` Name, `table` Parameters)
+`void` **_G.BFAnim:AddPart(`string` Name, `table` Parameters)**
 
 Adds a part to the parts list, making it animatable.
 
