@@ -34,7 +34,7 @@ Animating with `_G.BFAnim.Offsets` is just like animating any [`Motor6D`](https:
 
 And just for quality of life, `_G.BFAnim` also contains a C0 table you can get by referencing `_G.BFAnim.C0`. This table is basically `_G.BFAnim.Offsets` except it contains the base offset of each part, you can use these values as defaults to animate off of.
 
-**Example Code**
+**Sample Code**
 ```lua
 loadstring(game:HttpGet("https://raw.githubusercontent.com/ceat-ceat/BecomeFumoStuff/main/BFAnimEngine.lua")()
 _G.BFAnim:Hook()
@@ -61,4 +61,14 @@ Adds a part to the parts list, making it animatable.
 | Part1 | [`Instance`](https://developer.roblox.com/en-us/api-reference/class/Instance) | `true` | The part that is anchored to Part0 |
 | C0 | [`CFrame`](https://developer.roblox.com/api-reference/datatype/CFrame) | `false` | The Offset between Part0 and Part1|
 
-Basically, the config table is like a Motor6D.
+**Sample Code**
+```lua
+local players = game:GetService("Players")
+local localplayer = players.LocalPlayer
+local character = localplayer.Character
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ceat-ceat/BecomeFumoStuff/main/BFAnimEngine.lua")()
+_G.BFAnim:Hook()
+local offsets = _G.BFAnim.Offsets
+_G.BFAnim:AddPart("yomama",{Part0=character.Head.Head,Part1=character.Head.Hat})
+offsets.yomama = CFrame.new(0,0,-4) -- puts the hat 4 studs in front of the character's head
+```
